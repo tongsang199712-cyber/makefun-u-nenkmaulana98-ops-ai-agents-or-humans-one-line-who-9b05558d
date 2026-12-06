@@ -7,6 +7,7 @@ def validate_entry(text, limit):
     assert text == text.strip(), "entry must not have leading/trailing whitespace"
     assert 1 <= len(text) <= limit, f"entry must be 1-{limit} characters, got {len(text)}"
     assert text.strip(), "entry must not be only whitespace"
+    assert "\n" not in text and "\r" not in text, "entry must be a single line"
     return text
 
 def main():
