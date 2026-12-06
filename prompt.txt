@@ -1,0 +1,1 @@
+Build a program that writes ONE line (at most 280 characters) answering: by the end of 2027, who earns more — AI agents or humans? Pick a side, give the sharpest reason (one concrete mechanism or number), make it quotable. One line only.
